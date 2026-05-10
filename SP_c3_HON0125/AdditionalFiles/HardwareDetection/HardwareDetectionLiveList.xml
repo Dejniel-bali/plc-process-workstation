@@ -1,0 +1,50 @@
+<OnlineDevices>
+  <OnlineDevice VendorID="2A" DeviceID="301" TypeID="2A0301" DeviceType="IM151-3">
+    <DeviceRole>Device</DeviceRole>
+    <NameOfStation>et-stul-5</NameOfStation>
+    <MacAddress>28-63-36-12-FE-DE</MacAddress>
+    <IPAddress>192.168.0.105</IPAddress>
+  </OnlineDevice>
+  <OnlineDevice VendorID="2A" DeviceID="313" TypeID="2A0313" DeviceType="ET200SP">
+    <DeviceRole>Device</DeviceRole>
+    <NameOfStation>et-stul-8</NameOfStation>
+    <MacAddress>28-63-36-41-CD-C0</MacAddress>
+    <IPAddress>192.168.0.108</IPAddress>
+  </OnlineDevice>
+  <OnlineDevice VendorID="2A" DeviceID="301" TypeID="2A0301" DeviceType="IM151-3">
+    <DeviceRole>Device</DeviceRole>
+    <NameOfStation>et-stul-6</NameOfStation>
+    <MacAddress>28-63-36-12-FE-E9</MacAddress>
+    <IPAddress>192.168.0.106</IPAddress>
+  </OnlineDevice>
+  <OnlineDevice VendorID="2A" DeviceID="301" TypeID="2A0301" DeviceType="IM151-3">
+    <DeviceRole>Device</DeviceRole>
+    <NameOfStation>et-stul-1</NameOfStation>
+    <MacAddress>28-63-36-13-4A-01</MacAddress>
+    <IPAddress>192.168.0.101</IPAddress>
+  </OnlineDevice>
+  <OnlineDevice VendorID="2A" DeviceID="301" TypeID="2A0301" DeviceType="IM151-3">
+    <DeviceRole>Device</DeviceRole>
+    <NameOfStation>et-stul-3</NameOfStation>
+    <MacAddress>28-63-36-13-4B-00</MacAddress>
+    <IPAddress>192.168.0.103</IPAddress>
+  </OnlineDevice>
+  <OnlineDevice VendorID="2A" DeviceID="313" TypeID="2A0313" DeviceType="ET200SP">
+    <DeviceRole>Device</DeviceRole>
+    <NameOfStation>et-stul-7</NameOfStation>
+    <MacAddress>28-63-36-41-CF-A5</MacAddress>
+    <IPAddress>192.168.0.107</IPAddress>
+  </OnlineDevice>
+  <OnlineDevice VendorID="2A" DeviceID="301" TypeID="2A0301" DeviceType="IM151-3">
+    <DeviceRole>Device</DeviceRole>
+    <NameOfStation>et-stul-2</NameOfStation>
+    <MacAddress>28-63-36-13-4A-F4</MacAddress>
+    <IPAddress>192.168.0.102</IPAddress>
+  </OnlineDevice>
+  <OnlineDevice VendorID="2A" DeviceID="301" TypeID="2A0301" DeviceType="IM151-3">
+    <DeviceRole>Device</DeviceRole>
+    <NameOfStation>et-stul-4</NameOfStation>
+    <MacAddress>28-63-36-12-FE-EC</MacAddress>
+    <IPAddress>192.168.0.104</IPAddress>
+  </OnlineDevice>
+</OnlineDevices>
